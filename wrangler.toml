@@ -1,0 +1,13 @@
+name = "toyme"
+type = "javascript"
+account_id = "YOUR_CLOUDFLARE_ACCOUNT_ID"
+compatibility_date = "2025-12-03"
+# If you plan to publish Pages output via wrangler:
+[build]
+  command = "npm run build:pages"
+  upload_format = "service-worker"
+  # Alternatively, build locally and run `wrangler pages publish ./output --project-name=toyme` from CLI.
+
+[vars]
+# Add runtime vars here if needed e.g.
+# NEXT_PUBLIC_SITE_URL = "https://toyme.thenuwara.workers.dev"
